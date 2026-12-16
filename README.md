@@ -37,7 +37,7 @@
 
   <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=marcosgxmes&rank_icon=github&show_icons=true&include_all_commits=true&theme=midnight-purple" alt="Estatísticas do GitHub" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=marcosgxmes&layout=compact&langs_count=5&theme=midnight-purple" alt="Linguagens mais usadas" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=marcosgxmes&layout=compact&langs_count=6&theme=midnight-purple" alt="Linguagens mais usadas" />
 </p>
 
 
